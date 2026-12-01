@@ -1,0 +1,5 @@
+user;password;admin
+# admin: si = amministratore, no = utente normale (obbligatorio)
+# se la password contiene ';' mettila tra virgolette: "Pass;word"
+mario;Password1!;si
+luca;Password2!;no

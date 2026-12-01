@@ -1,0 +1,8 @@
+ip;user;password;os
+# Windows: SMB 445 (usare Administrator built-in o un admin di dominio, es. DOMINIO\admin)
+192.168.1.10;Administrator;PasswordAdmin1;windows
+# Linux: SSH 22 (root, oppure utente con sudo)
+192.168.1.20;root;PasswordRoot;linux
+192.168.1.21;ubuntu;PasswordSudo;linux
+# OS vuoto o "auto": rilevamento automatico (porte 445/22 + banner SSH)
+192.168.1.30;admin;Password;
